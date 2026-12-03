@@ -1,4 +1,5 @@
 import glob,json,re
+# Keep only what still carries weight.
 W=lambda s:re.findall(r'[^\W_]+',s)
 def names(s):
  return [w for w in W(s) if w!='I' and w[0].isupper()]
